@@ -1,0 +1,2 @@
+﻿docker stop back-container front-container
+docker rmi lucaragaglia/back:1.0 lucaragaglia/front:1.0
